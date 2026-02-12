@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="OrangeHRM Automation Suite">
+
+    <test name="Login Test">
+        <classes>
+            <class name="tests.LaunchTest"/>
+            <class name="tests.LoginTest"/>
+            <class name="tests.employeetest.AddEmployeeTest"/>
+            <class name="tests.employeetest.ViewEmployeeTest"/>
+            <class name="tests.employeetest.UpdateEmployeeTest"/>
+            <class name="tests.employeetest.DeleteEmployeeTest"/>
+        </classes>
+    </test>
+
+</suite>
